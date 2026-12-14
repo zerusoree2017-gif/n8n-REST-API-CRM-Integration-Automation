@@ -85,7 +85,7 @@ These screenshots show the actual implementation stages and testing evidence.
 
 ### 01. Webhook Trigger & Lead Capture Setup
 
-![Webhook Trigger & Lead Capture Setup](screenshots/01-webhook-trigger-lead-capture.png)
+![Webhook Trigger & Lead Capture Setup](Webhook%20Trigger%20%26%20Lead%20Capture%20Setup.jpg)
 
 ### 02. REST API Connection & CRM Data Mapping
 
