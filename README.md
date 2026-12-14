@@ -89,7 +89,7 @@ These screenshots show the actual implementation stages and testing evidence.
 
 ### 02. REST API Connection & CRM Data Mapping
 
-![REST API Connection & CRM Data Mapping](screenshots/02-rest-api-connection-crm-data-mapping.png)
+![REST API Connection & CRM Data Mapping](REST%20API%20Connection%20%26%20CRM%20Data%20Mapping.jpg)
 
 ### 03. REST API Integration Between CRM and Business Applications
 
