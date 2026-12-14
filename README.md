@@ -91,15 +91,11 @@ These screenshots show the actual implementation stages and testing evidence.
 
 ![REST API Connection & CRM Data Mapping](REST%20API%20Connection%20%26%20CRM%20Data%20Mapping.jpg)
 
-### 03. REST API Integration Between CRM and Business Applications
-
-![REST API Integration Between CRM and Business Applications](screenshots/03-rest-api-crm-business-app-integration.png)
-
-### 04. API Request Testing, Data Mapping and Integration Validation
+### 03. API Request Testing, Data Mapping and Integration Validation
 
 ![43 API Request Testing, Data Mapping and Integration Validation](43%20API%20Request%20Testing%2C%20Data%20Mapping%20and%20Integration%20Validation.png)
 
-### 05. Workflow Testing & Successful Data Transfer
+### 04. Workflow Testing & Successful Data Transfer
 
 ![Workflow Testing & Successful Data Transfer](Workflow%20Testing%20%26%20Successful%20Data%20Transfer.jpg)
 
@@ -138,6 +134,8 @@ I can help with:
 - CRM data mapping and synchronization.
 - Business application integration.
 - Automated lead management workflows.
+  
+
 
 ## 🤝 Let's Connect
 
@@ -147,10 +145,9 @@ I enjoy turning repetitive business tasks into practical, connected automation w
 
 Let's discuss your workflow requirements and build a solution that fits your business.
 
-**Upwork:** [View My Upwork Profile](ADD_YOUR_UPWORK_PROFILE_LINK)
+**Upwork:** https://www.upwork.com/freelancers/~010472b5935fc59690
 
-**LinkedIn:** [Connect With Me](ADD_YOUR_LINKEDIN_PROFILE_LINK)
-
+**LinkedIn:** https://www.linkedin.com/in/zerihun-abera13/
 
 ---
 
