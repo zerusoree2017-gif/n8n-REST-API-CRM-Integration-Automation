@@ -97,11 +97,11 @@ These screenshots show the actual implementation stages and testing evidence.
 
 ### 04. API Request Testing, Data Mapping and Integration Validation
 
-![API Request Testing, Data Mapping and Integration Validation](screenshots/04-api-testing-data-mapping-validation.png)
+![43 API Request Testing, Data Mapping and Integration Validation](43%20API%20Request%20Testing%2C%20Data%20Mapping%20and%20Integration%20Validation.png)
 
 ### 05. Workflow Testing & Successful Data Transfer
 
-![Workflow Testing & Successful Data Transfer](screenshots/05-workflow-testing-successful-data-transfer.png)
+![Workflow Testing & Successful Data Transfer](Workflow%20Testing%20%26%20Successful%20Data%20Transfer.jpg)
 
 ## 🛠️ Tools & Technical Skills
 
